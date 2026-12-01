@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1430" viewBox="0 0 1200 1430" role="img" aria-labelledby="title desc">
+  <title id="title">AutoTrust Research Execution Process</title>
+  <desc id="desc">A six-stage vertical flowchart from problem analysis to documented prototype and future evaluation plan.</desc>
+  <rect width="1200" height="1430" fill="#ffffff"/>
+  <text x="600" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#1f4e79">AutoTrust Research Execution Process</text>
+  <text x="600" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#4a5560">Design-and-build research approach</text>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#9aa9b8" flood-opacity="0.32"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 z" fill="#2f75b5"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g filter="url(#shadow)">
+      <rect x="190" y="175" width="820" height="125" rx="18" fill="#d9eaf7" stroke="#2f75b5" stroke-width="3"/>
+      <rect x="190" y="390" width="820" height="125" rx="18" fill="#eaf3fa" stroke="#2f75b5" stroke-width="3"/>
+      <rect x="190" y="605" width="820" height="125" rx="18" fill="#d9eaf7" stroke="#2f75b5" stroke-width="3"/>
+      <rect x="190" y="820" width="820" height="125" rx="18" fill="#eaf3fa" stroke="#2f75b5" stroke-width="3"/>
+      <rect x="190" y="1035" width="820" height="125" rx="18" fill="#d9eaf7" stroke="#2f75b5" stroke-width="3"/>
+      <rect x="130" y="1250" width="940" height="135" rx="20" fill="#dce6d2" stroke="#70ad47" stroke-width="3"/>
+    </g>
+    <g stroke="#2f75b5" stroke-width="5" marker-end="url(#arrow)">
+      <line x1="600" y1="305" x2="600" y2="370"/><line x1="600" y1="520" x2="600" y2="585"/><line x1="600" y1="735" x2="600" y2="800"/><line x1="600" y1="950" x2="600" y2="1015"/><line x1="600" y1="1165" x2="600" y2="1230"/>
+    </g>
+    <g fill="#17365d" font-size="30" font-weight="700">
+      <text x="600" y="225">1. Problem Analysis</text><text x="600" y="440">2. Artifact Analysis</text><text x="600" y="655">3. System Design</text><text x="600" y="870">4. Implementation</text><text x="600" y="1085">5. Verification Planning</text>
+    </g>
+    <g fill="#2b2b2b" font-size="20">
+      <text x="600" y="266">Identify information asymmetry and early purchase-decision needs.</text>
+      <text x="600" y="481">Review the React/Vite client, Flask API, SQLite, and rule/model components.</text>
+      <text x="600" y="696">Define decision-report layers, workflows, data persistence, and safeguards.</text>
+      <text x="600" y="911">Develop valuation, inspection, market, risk, cost, listing, comparison, and admin modules.</text>
+      <text x="600" y="1126">Define functional test cases and future empirical evaluation measures.</text>
+    </g>
+    <text x="600" y="1306" font-size="30" font-weight="700" fill="#385723">6. Documented Prototype and Future Evaluation Plan</text>
+    <text x="600" y="1348" font-size="20" fill="#2b2b2b">Working prototype with documented scope, limitations, and planned evaluation.</text>
+  </g>
+</svg>

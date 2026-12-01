@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+  <title id="title">AutoTrust System Architecture</title>
+  <desc id="desc">Simple architecture flow from user to frontend, backend, decision engine, and database.</desc>
+  <defs>
+    <linearGradient id="top" x1="0" x2="1">
+      <stop offset="0" stop-color="#17365d"/>
+      <stop offset="1" stop-color="#2f75b5"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#355c7d"/>
+    </marker>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #ffffff; }
+      .sub { font-family: Arial, sans-serif; font-size: 17px; fill: #dbeafe; }
+      .head { font-family: Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #17365d; }
+      .body { font-family: Arial, sans-serif; font-size: 16px; fill: #263746; }
+      .label { font-family: Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #355c7d; }
+    </style>
+  </defs>
+  <rect width="1400" height="720" fill="#f8fafc"/>
+  <rect width="1400" height="115" fill="url(#top)"/>
+  <text class="title" x="700" y="52" text-anchor="middle">AutoTrust System Architecture</text>
+  <text class="sub" x="700" y="84" text-anchor="middle">Used-car valuation and decision-support system</text>
+
+  <!-- Main flow -->
+  <g stroke="#355c7d" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <line x1="275" y1="330" x2="350" y2="330"/>
+    <line x1="585" y1="330" x2="660" y2="330"/>
+    <line x1="895" y1="330" x2="970" y2="330"/>
+    <line x1="1205" y1="330" x2="1280" y2="330"/>
+    <line x1="210" y1="255" x2="210" y2="185"/>
+  </g>
+
+  <g stroke-width="3">
+    <rect x="60" y="275" width="215" height="110" rx="16" fill="#dbeaf8" stroke="#4d86b8"/>
+    <rect x="350" y="275" width="235" height="110" rx="16" fill="#d7f0ed" stroke="#16847b"/>
+    <rect x="660" y="275" width="235" height="110" rx="16" fill="#ffeac2" stroke="#c77d12"/>
+    <rect x="970" y="275" width="235" height="110" rx="16" fill="#ffeac2" stroke="#c77d12"/>
+    <rect x="1280" y="275" width="100" height="110" rx="16" fill="#e6daf5" stroke="#7b61a8"/>
+    <rect x="70" y="135" width="280" height="90" rx="16" fill="#dbeaf8" stroke="#4d86b8"/>
+  </g>
+
+  <text class="head" x="167" y="320" text-anchor="middle">User</text>
+  <text class="body" x="167" y="347" text-anchor="middle">Buyer / Seller</text>
+  <text class="body" x="167" y="369" text-anchor="middle">Vehicle details</text>
+
+  <text class="head" x="467" y="320" text-anchor="middle">React / Vite</text>
+  <text class="body" x="467" y="347" text-anchor="middle">Web interface</text>
+  <text class="body" x="467" y="369" text-anchor="middle">Forms and reports</text>
+
+  <text class="head" x="777" y="320" text-anchor="middle">Flask API</text>
+  <text class="body" x="777" y="347" text-anchor="middle">Authentication</text>
+  <text class="body" x="777" y="369" text-anchor="middle">Request handling</text>
+
+  <text class="head" x="1087" y="320" text-anchor="middle">Decision Engine</text>
+  <text class="body" x="1087" y="347" text-anchor="middle">ML price + inspection</text>
+  <text class="body" x="1087" y="369" text-anchor="middle">Risk and market result</text>
+
+  <text class="head" x="1330" y="320" text-anchor="middle" font-size="18">Data</text>
+  <text class="body" x="1330" y="347" text-anchor="middle" font-size="14">SQLite</text>
+  <text class="body" x="1330" y="369" text-anchor="middle" font-size="14">Uploads</text>
+
+  <text class="head" x="210" y="171" text-anchor="middle">Administrator</text>
+  <text class="body" x="210" y="198" text-anchor="middle">Users and listings</text>
+
+  <!-- Return/result callout -->
+  <rect x="385" y="500" width="630" height="95" rx="18" fill="#e0efd5" stroke="#70ad47" stroke-width="3"/>
+  <text class="head" x="700" y="540" text-anchor="middle">Final Output</text>
+  <text class="body" x="700" y="570" text-anchor="middle">Price estimate, inspection score, risk result, and purchase report</text>
+  <path d="M1087 385 V450 H700 V495" fill="none" stroke="#70ad47" stroke-width="4" marker-end="url(#arrow)"/>
+  <text class="label" x="700" y="665" text-anchor="middle">Main flow: User → Website → Backend → Decision → Stored data</text>
+</svg>

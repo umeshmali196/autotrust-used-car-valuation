@@ -1,0 +1,21 @@
+Create one complete, compilable Overleaf LaTeX file for the AutoTrust paper described below. Use the formatting style of an IEEE conference paper: \documentclass[conference]{IEEEtran}, Times-like IEEE typography, two columns after the title, numbered sections, abstract, IEEE keywords, tables/figures, and IEEE numbered references.
+
+Author block:
+- Mr. Umesh Mahajan (PRN: MC25OB1061)
+- Prof. Shraddha Murude (Project Guide)
+- Department of MCA, Indira College of Engineering & Management, Pune, India
+
+Title:
+AutoTrust: An Interpretable Used-Car Valuation and Purchase-Decision Support Platform
+
+Requirements:
+1. Return ONLY one complete LaTeX code block. Do not add explanations outside the code.
+2. It must compile in a new Overleaf project using pdfLaTeX with no external images, bibliography files, or custom class files.
+3. Use \begin{abstract}, \begin{IEEEkeywords}, \section, \subsection, table environments, figure placeholders made using \fbox, and \begin{thebibliography}.
+4. Include these sections: Introduction; Problem Statement and Study Scope; Objectives and Research Questions; Related Work and Research Gap; Research Methodology; Proposed System; System Design and Algorithms; Implementation and Results Status; Ethical, Privacy, and Security Considerations; Discussion; Limitations and Future Work; Conclusion; References.
+5. Keep the following scope statement accurate: AutoTrust is a React/Vite + Flask + SQLite prototype with a deterministic SimpleCarPriceModel and hand-authored rules. It is NOT a trained, validated ML model or a proven fraud detector. Do NOT invent accuracy, MAE, RMSE, F1, dataset size, user-study results, latency results, or external API integrations.
+6. Explain that it offers preliminary valuation, inspection-score adjustment, static market context factors, transparent risk flags, ownership-cost estimation, negotiation guidance, comparison, history, listings, evidence metadata, and administrator controls.
+7. Include formulas for base value, condition adjustment, context benchmark, and EMI; label all factors as prototype assumptions rather than empirically calibrated findings.
+8. Include a table named "Evaluation Plan" whose results cells say "To be populated after experimentation".
+9. Use the following real references only: Akerlof (1970) market for lemons; Rosen (1974) hedonic prices; Breiman (2001) random forests; Ribeiro et al. (2016) LIME; Lundberg and Lee (2017) SHAP; Hlavacek (2017) odometer fraud; Goldstein and Uchida (2016) anomaly detection.
+10. Write formal, original academic English. Avoid copying any wording from other papers.

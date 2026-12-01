@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1250" viewBox="0 0 900 1250" role="img" aria-labelledby="title desc">
+  <title id="title">AutoTrust Decision Report Flow</title>
+  <desc id="desc">Simple vertical flow from starting the system to displaying and saving the decision report.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" x2="1">
+      <stop offset="0" stop-color="#17365d"/>
+      <stop offset="1" stop-color="#2f75b5"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2f75b5"/>
+    </marker>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 32px; font-weight: 700; fill: #ffffff; }
+      .box { font-family: Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #17365d; }
+    </style>
+  </defs>
+  <rect width="900" height="1250" fill="#f8fafc"/>
+  <rect width="900" height="105" fill="url(#header)"/>
+  <text class="title" x="450" y="64" text-anchor="middle">AutoTrust Decision-Report Flow</text>
+
+  <g stroke="#2f75b5" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <line x1="450" y1="180" x2="450" y2="220"/>
+    <line x1="450" y1="290" x2="450" y2="330"/>
+    <line x1="450" y1="400" x2="450" y2="440"/>
+    <line x1="450" y1="510" x2="450" y2="550"/>
+    <line x1="450" y1="620" x2="450" y2="660"/>
+    <line x1="450" y1="730" x2="450" y2="770"/>
+    <line x1="450" y1="840" x2="450" y2="880"/>
+    <line x1="450" y1="950" x2="450" y2="990"/>
+    <line x1="450" y1="1060" x2="450" y2="1100"/>
+  </g>
+
+  <g stroke="#2f75b5" stroke-width="3">
+    <rect x="250" y="125" width="400" height="55" rx="27" fill="#dceaf8"/>
+    <rect x="250" y="235" width="400" height="55" rx="12" fill="#e5f3f1"/>
+    <rect x="250" y="345" width="400" height="55" rx="12" fill="#e5f3f1"/>
+    <rect x="250" y="455" width="400" height="55" rx="12" fill="#fff0d6"/>
+    <rect x="250" y="565" width="400" height="55" rx="12" fill="#fff0d6"/>
+    <rect x="250" y="675" width="400" height="55" rx="12" fill="#fff0d6"/>
+    <rect x="250" y="785" width="400" height="55" rx="12" fill="#fff0d6"/>
+    <rect x="250" y="895" width="400" height="55" rx="12" fill="#fff0d6"/>
+    <rect x="250" y="1005" width="400" height="55" rx="12" fill="#e7def5"/>
+    <rect x="250" y="1115" width="400" height="55" rx="27" fill="#dcedcf" stroke="#70ad47"/>
+  </g>
+
+  <text class="box" x="450" y="161" text-anchor="middle">Start</text>
+  <text class="box" x="450" y="271" text-anchor="middle">Enter vehicle details</text>
+  <text class="box" x="450" y="381" text-anchor="middle">Validate data</text>
+  <text class="box" x="450" y="491" text-anchor="middle">Predict price</text>
+  <text class="box" x="450" y="601" text-anchor="middle">Calculate inspection score</text>
+  <text class="box" x="450" y="711" text-anchor="middle">Analyse market and risk</text>
+  <text class="box" x="450" y="821" text-anchor="middle">Generate recommendation</text>
+  <text class="box" x="450" y="931" text-anchor="middle">Display decision report</text>
+  <text class="box" x="450" y="1041" text-anchor="middle">Save report</text>
+  <text class="box" x="450" y="1151" text-anchor="middle">End</text>
+</svg>

@@ -1,0 +1,221 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2579 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+/F1 16 Tf
+(Real-World Problems Solved by the Used-Car Valuation Platform) Tj
+72 766 Td
+/F1 10 Tf
+() Tj
+72 750 Td
+/F1 10 Tf
+(Main users helped: car sellers, car buyers, and platform admins.) Tj
+72 734 Td
+/F1 10 Tf
+(Main benefit: transparent, fair, and inspection-based used-car pricing.) Tj
+72 718 Td
+/F1 10 Tf
+(Project type: AI used-car valuation, marketplace, and admin management platform.) Tj
+72 698 Td
+/F1 10 Tf
+() Tj
+72 678 Td
+/F1 12 Tf
+(1. Unclear Used-Car Resale Value) Tj
+72 664 Td
+/F1 10 Tf
+(Many sellers and buyers do not know the correct resale value of a used car. This project) Tj
+72 650 Td
+/F1 10 Tf
+(solves that problem by calculating an estimated fair price using car details such as) Tj
+72 636 Td
+/F1 10 Tf
+(year, kilometers driven, brand, fuel type, ownership, city, service history, insurance,) Tj
+72 622 Td
+/F1 10 Tf
+(and inspection condition.) Tj
+72 602 Td
+/F1 12 Tf
+(2. Overpricing and Underpricing Fraud) Tj
+72 588 Td
+/F1 10 Tf
+(In the used-car market, some cars are overpriced and some are sold too cheaply. The) Tj
+72 574 Td
+/F1 10 Tf
+(platform compares predicted price with market value and shows a Low, Fair, or High price) Tj
+72 560 Td
+/F1 10 Tf
+(label. This helps buyers avoid overpriced cars and helps sellers avoid selling below) Tj
+72 546 Td
+/F1 10 Tf
+(value.) Tj
+72 526 Td
+/F1 12 Tf
+(3. No Proper Inspection-Based Price Adjustment) Tj
+72 512 Td
+/F1 10 Tf
+(A car's condition strongly affects resale value, but many simple prediction systems) Tj
+72 498 Td
+/F1 10 Tf
+(ignore it. This project includes an inspection checklist for engine condition, tyre) Tj
+72 484 Td
+/F1 10 Tf
+(condition, documents, accident signs, and service records. The inspection score adjusts) Tj
+72 470 Td
+/F1 10 Tf
+(the final valuation.) Tj
+72 450 Td
+/F1 12 Tf
+(4. Lack of City-Wise Market Comparison) Tj
+72 436 Td
+/F1 10 Tf
+(Used-car prices change from city to city. A car may sell for a different price in Delhi,) Tj
+72 422 Td
+/F1 10 Tf
+(Mumbai, Bengaluru, Pune, or Hyderabad. This platform includes location/city details and) Tj
+72 408 Td
+/F1 10 Tf
+(gives a market comparison so the user gets a more practical valuation.) Tj
+72 388 Td
+/F1 12 Tf
+(5. Poor Buyer-Seller Trust) Tj
+72 374 Td
+/F1 10 Tf
+(Buyers often hesitate because they do not know whether the asking price is fair. Sellers) Tj
+72 360 Td
+/F1 10 Tf
+(also struggle to prove their price. The system provides a valuation report, inspection) Tj
+72 346 Td
+/F1 10 Tf
+(score, document upload flow, and fair price label to increase trust between buyer and) Tj
+72 332 Td
+/F1 10 Tf
+(seller.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2565 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+/F1 12 Tf
+(6. No Organized Car Listing System) Tj
+72 776 Td
+/F1 10 Tf
+(A normal prediction project only gives a price and stops there. This project allows) Tj
+72 762 Td
+/F1 10 Tf
+(users to create a car sale listing after valuation. Buyers can browse cars and filter by) Tj
+72 748 Td
+/F1 10 Tf
+(brand, city, fuel type, and price. This makes the project useful as a small marketplace.) Tj
+72 728 Td
+/F1 12 Tf
+(7. Difficulty Managing Users and Platform Activity) Tj
+72 714 Td
+/F1 10 Tf
+(Real platforms need admin control. The admin dashboard solves this by showing total) Tj
+72 700 Td
+/F1 10 Tf
+(users, active users, predictions today, total listings, pending listings, charts, recent) Tj
+72 686 Td
+/F1 10 Tf
+(predictions, user management, and listing approval or blocking.) Tj
+72 666 Td
+/F1 12 Tf
+(8. No Report or Certificate for Valuation) Tj
+72 652 Td
+/F1 10 Tf
+(Users often need a report to share with buyers, sellers, dealers, or for personal) Tj
+72 638 Td
+/F1 10 Tf
+(records. This project includes a PDF-style valuation report preview with expected price,) Tj
+72 624 Td
+/F1 10 Tf
+(market comparison, inspection score, price range, and depreciation estimate.) Tj
+72 604 Td
+/F1 12 Tf
+(9. Missing Document Verification Flow) Tj
+72 590 Td
+/F1 10 Tf
+(Important documents like RC book, insurance, PUC, and service records affect trust and) Tj
+72 576 Td
+/F1 10 Tf
+(resale value. The project adds document upload sections so the platform can later) Tj
+72 562 Td
+/F1 10 Tf
+(support admin verification.) Tj
+72 542 Td
+/F1 12 Tf
+(10. Lack of Smart Selling Guidance) Tj
+72 528 Td
+/F1 10 Tf
+(Many sellers do not know when to sell or which repairs improve resale value. The project) Tj
+72 514 Td
+/F1 10 Tf
+(includes AI suggestion panels such as best time to sell, expected depreciation, and) Tj
+72 500 Td
+/F1 10 Tf
+(repair suggestions.) Tj
+72 480 Td
+/F1 12 Tf
+(11. Separate Admin Security) Tj
+72 466 Td
+/F1 10 Tf
+(Admin access should not be mixed with normal user login. The project solves this by) Tj
+72 452 Td
+/F1 10 Tf
+(adding separate admin login and admin signup pages, so admin accounts can be managed) Tj
+72 438 Td
+/F1 10 Tf
+(separately from normal users.) Tj
+72 418 Td
+/F1 12 Tf
+(12. Complete Real-Life Use Case) Tj
+72 404 Td
+/F1 10 Tf
+(Overall, the project solves unfair and confusing used-car pricing by combining AI-based) Tj
+72 390 Td
+/F1 10 Tf
+(valuation, market comparison, inspection scoring, listing management, buyer filtering,) Tj
+72 376 Td
+/F1 10 Tf
+(PDF reports, document flow, notifications, and admin control in one platform.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000002822 00000 n 
+0000002948 00000 n 
+0000005565 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5691
+%%EOF

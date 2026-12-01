@@ -1,0 +1,71 @@
+his project solves a real-life used-car problem:
+
+Main Problem
+People do not know the correct resale value of a used car.
+
+Because of that:
+
+Sellers may sell their car too cheap.
+Buyers may pay too much.
+Dealers may manipulate price.
+Users cannot easily compare market price.
+Car condition is often ignored.
+Documents and service history are not checked properly.
+Admin has no system to manage users, predictions, and listings.
+What Your Project Solves
+
+Your project becomes a Used Car Valuation and Marketplace Platform.
+
+It helps:
+
+Car Sellers
+
+Know fair selling price
+Get price range, not just one amount
+Understand if their car price is Low, Fair, or High
+Create car sale listing
+Download valuation report
+Improve resale value using suggestions
+Car Buyers
+
+Browse listed cars
+Filter by city, brand, fuel, price
+Avoid overpriced cars
+Compare price with predicted fair value
+Save favorite cars
+Admins
+
+Manage users
+Block fake users
+Approve/block car listings
+See prediction history
+View charts and reports
+Monitor platform activity
+Used Car Market
+
+Reduces fraud pricing
+Makes price transparent
+Adds inspection-based value adjustment
+Checks documents like RC, insurance, PUC
+Helps both buyer and seller make better decisions
+Real-World Example
+
+A person wants to sell a 2019 Hyundai i20.
+
+Without your project:
+They may randomly ask ₹5 lakh or accept ₹3.5 lakh from dealer.
+
+With your project:
+They enter car details, KM, city, fuel, insurance, accident history, service history, inspection condition.
+
+System shows:
+
+Expected Price: ₹4.65 lakh
+Price Range: ₹4.25 lakh - ₹5.05 lakh
+Market Label: Fair
+Inspection Score: 86/100
+Now seller knows the correct price and buyer can trust the valuation better.
+
+Final Project Statement
+
+Your project solves the problem of unfair and confusing used-car pricing by providing AI-based car valuation, market comparison, inspection scoring, listings, reports, and admin management in one platform.

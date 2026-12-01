@@ -1,0 +1,1 @@
+from backend.simple_model import SimpleCarPriceModel
